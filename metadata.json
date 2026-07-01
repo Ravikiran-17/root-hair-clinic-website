@@ -1,0 +1,6 @@
+{
+  "name": "Root Care Hair Clinic",
+  "description": "Premium unisex hair care clinic offering natural coloring, anti-dandruff, hair fall control, and luxury spa treatments with online booking, product sales, feedback, and live order tracking.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
